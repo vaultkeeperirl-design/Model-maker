@@ -1,0 +1,8 @@
+mergekit
+lm-eval
+torch
+transformers
+pyyaml
+accelerate
+datasets
+scipy
